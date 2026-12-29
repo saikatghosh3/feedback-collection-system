@@ -1,5 +1,4 @@
 node_modules
-.env
 
 # Feedback Collection System
 
@@ -245,3 +244,12 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 For support and questions, please open an issue in the repository or contact the development team.
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
+config.bat
